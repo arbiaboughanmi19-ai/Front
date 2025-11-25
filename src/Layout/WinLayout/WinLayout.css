@@ -1,0 +1,20 @@
+.layout {
+  display: flex;
+  min-height: 100vh;
+  background: var(--bg);
+}
+
+/* adjust content spacing for apple-like look */
+.layout-content,
+.layout .layout-content {
+  flex: 1;
+  padding: 28px;
+  background: transparent;
+  overflow-y: auto;
+}
+
+/* center content container */
+.layout-content > .display-wrap,
+.layout .layout-content > .display-wrap {
+  padding: 0; /* Display handles internal padding */
+}
